@@ -105,12 +105,28 @@ img,.img-slot{width:100%;border-radius:6px;display:block;object-fit:cover;border
 .method h2{font-size:26px;color:var(--ink);margin-bottom:10px}
 footer{padding:30px 0 60px;font-size:13px;color:var(--muted);text-align:center}
 details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-collapse:collapse;margin-top:8px} details td,details th{padding:4px 10px;border-bottom:1px solid var(--line);text-align:right} details td:first-child,details th:first-child{text-align:left}
+/* plan de acción */
+.health{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:14px}
+.hc{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--muted);border-radius:8px;padding:16px 18px}
+.hc.crit{border-left-color:#b23b2a}.hc.warn{border-left-color:#c98a12}.hc.ok{border-left-color:#1f7a4d}
+.st{display:inline-block;font:800 11px/1 "Nunito Sans";letter-spacing:.1em;text-transform:uppercase;padding:5px 8px;border-radius:4px;white-space:nowrap}
+.st.crit{background:#f7e3df;color:#b23b2a}.st.warn{background:#fbf0d9;color:#8a5d06}.st.ok{background:#e3f1e9;color:#1f7a4d}.st.todo{background:#eceef3;color:#3d4458}
+.hc b{display:block;font-size:17px;margin:10px 0 4px}.hc span:not(.st){font-size:14px;color:var(--muted)}
+.plan{width:100%;border-collapse:collapse;margin-top:30px;font-size:15px;background:var(--card);border:1px solid var(--line)}
+.plan th{background:var(--deep);color:#fff;text-align:left;font:800 11px/1.2 "Nunito Sans";letter-spacing:.1em;text-transform:uppercase;padding:12px}
+.plan td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+.plan td b{display:block}.plan td small{color:var(--muted)}
+.prio{font:800 13px "Nunito Sans";white-space:nowrap}
+.prio.p1{color:#b23b2a}.prio.p2{color:#8a5d06}.prio.p3{color:#3d4458}
+.plan tr.grp td{background:#f3efe8;font:800 12px "Nunito Sans";letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.cta{display:inline-block;margin-top:16px;background:var(--deep);color:#fff;text-decoration:none;font:800 13px "Nunito Sans";letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;border-radius:6px}
+@media (max-width:860px){.health{grid-template-columns:1fr}.plan thead{display:none}.plan,.plan tbody,.plan tr,.plan td{display:block;width:100%}.plan tr{border-bottom:2px solid var(--line)}.plan td{border:0;padding:6px 12px}}
 @media (max-width:860px){.cover,.exclusive,.two,.movers,.stories,.notes,.bts{grid-template-columns:1fr}.kpis,.next{grid-template-columns:1fr 1fr}.trend{grid-template-columns:1fr 1fr}.exclusive{padding:26px}.pb-row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><span>Edición mensual N.º 1 · Jueves 3 de diciembre de 2026</span><span>El mes: noviembre · Contra: octubre · Producto: actuaria+ · Solo para el equipo</span></div>
+  <div class="top"><span>Edición mensual N.º 1 · Jueves 3 de diciembre de 2026</span><span>El mes: noviembre · Contra: octubre · Producto: actuaria+ · Informe del área de Producto Digital</span></div>
   <header class="mast">
     <div class="brand">PULSO<span>+</span></div>
     <div class="tag">El informe de los productos digitales de Actuaria · Lo que pasó, lo que importa y lo que decidimos</div>
@@ -120,7 +136,7 @@ details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-
   <li><a href="#portada">Portada</a></li><li><a href="#el-mes">El mes</a></li><li><a href="#exclusiva">Renovación</a></li>
   <li><a href="#historias">Historias</a></li><li><a href="#friccion">Fricción</a></li><li><a href="#soporte">Soporte</a></li>
   <li><a href="#dia-a-dia">Día a día</a></li><li><a href="#detras">Detrás de cámaras</a></li><li><a href="#viene">Lo que viene</a></li>
-  <li><a href="#notas">Notas de Producto</a></li>
+  <li><a href="#notas">Notas de Producto</a></li><li><a href="#plan">Plan de acción</a></li>
 </ul></nav>
 
 <main class="wrap">
@@ -134,6 +150,7 @@ details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-
       <p>Las sesiones casi se triplicaron frente a octubre (2 476) y los usuarios únicos se multiplicaron por tres (eran 1 022; Clarity los cuenta por navegador, no por persona). Detrás está la campaña de renovación: 2 712 sesiones entraron por un enlace de renovación. Pero no lo explica todo: sin esas sesiones, la plataforma igual creció 67 %.</p>
       <p>El día récord fue el jueves 26 de noviembre, con 899 sesiones, más que cualquier semana completa de octubre.</p>
       <div class="byline">Por el área de Producto Digital</div>
+      <a class="cta" href="#plan">Ver el plan de acción →</a>
     </div>
     <div><img src="img/portada-noviembre.jpg" alt="Ilustración editorial de un pulso digital que crece sobre un panel de control" style="aspect-ratio:16/9" loading="lazy"></div>
   </div>
@@ -331,6 +348,40 @@ details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-
   </div>
 </section>
 
+<section id="plan">
+  <div class="kicker">Plan de acción</div>
+  <h2 class="sec-title">Dónde poner atención y qué hacemos</h2>
+  <p class="lead">El semáforo resume el estado de cada parte de actuaria+ según los datos de este mes. Debajo, el plan priorizado: cada acción tiene un responsable, una meta que se puede medir y un plazo. Cada edición semanal actualiza el estado y la cifra, así vemos si lo que hicimos movió la aguja.</p>
+
+  <div class="kicker" style="color:var(--muted);margin-top:30px">Semáforo de noviembre</div>
+  <div class="health">
+    <div class="hc crit"><span class="st crit">✕ Crítico</span><b>Mi cuenta · Contactos</b><span>51 % de las sesiones con clics sin respuesta (160 de 311). Subió desde el 9 de noviembre.</span></div>
+    <div class="hc crit"><span class="st crit">✕ Crítico</span><b>Acceso e inicio de sesión</b><span>57 % de los tickets (29 de 51). Restablecer contraseña: 2,6 veces octubre. Respuesta al clic: 570 ms.</span></div>
+    <div class="hc warn"><span class="st warn">! Atención</span><b>Renovación 2026–2027</b><span>2 712 sesiones y 138 que abrieron la proforma, pero no sabemos cuántas empresas renovaron.</span></div>
+    <div class="hc warn"><span class="st warn">! Atención</span><b>Carga de datos y plantilla</b><span>De 1 a 8 tickets: bases que no suben, plantilla incompleta y errores en el paso 3.</span></div>
+    <div class="hc warn"><span class="st warn">! Atención</span><b>Mis estudios y Onboarding</b><span>Mis estudios: 18 % de sesiones con clics sin respuesta. Onboarding · Jerarquía: 199 clics sin respuesta en 150 sesiones.</span></div>
+    <div class="hc ok"><span class="st ok">✓ Bien</span><b>Nuevo estudio y estabilidad</b><span>Nuevo estudio: de 250 a 108 clics sin respuesta con el doble de uso. Clics de rabia en 0,8 % y menos visitas a la página de error.</span></div>
+  </div>
+
+  <table class="plan">
+    <thead><tr><th>Prioridad</th><th>Acción</th><th>Por qué (dato)</th><th>Responsable</th><th>Meta</th><th>Plazo</th><th>Estado</th></tr></thead>
+    <tbody>
+      <tr class="grp"><td colspan="7">Ahora · este sprint</td></tr>
+      <tr><td><span class="prio p1">P1</span></td><td><b>Corregir la pantalla de Contactos</b><small>Ver 10 grabaciones, detectar qué se toca sin respuesta y ajustar la pantalla.</small></td><td>160 de 311 sesiones con clics sin respuesta; 698 clics perdidos.</td><td>Producto + Diseño + Desarrollo</td><td>Menos de 15 % de sesiones con clics sin respuesta en Contactos</td><td>19 dic</td><td><span class="st todo">Pendiente</span></td></tr>
+      <tr><td><span class="prio p1">P1</span></td><td><b>Medir renovaciones reales</b><small>Cruzar con Comercial y Salesforce, y marcar en Clarity el evento «renovación confirmada».</small></td><td>138 sesiones abrieron la proforma; Clarity no cuenta contratos.</td><td>Producto + Comercial</td><td>Embudo por empresa en la edición mensual de diciembre</td><td>12 dic</td><td><span class="st todo">Pendiente</span></td></tr>
+      <tr><td><span class="prio p1">P1</span></td><td><b>Acceso más claro, primeros arreglos</b><small>Mensajes de error que expliquen qué hacer y un camino visible para recuperar usuario y contraseña.</small></td><td>29 tickets de acceso; 184 sesiones en restablecer contraseña.</td><td>Producto + Soporte</td><td>Menos de 20 tickets de acceso en diciembre</td><td>19 dic</td><td><span class="st todo">Pendiente</span></td></tr>
+      <tr class="grp"><td colspan="7">Próximo · este mes</td></tr>
+      <tr><td><span class="prio p2">P2</span></td><td><b>Revisar la carga de datos</b><small>Paso 3 y plantilla descargable con todos sus encabezados.</small></td><td>De 1 a 8 tickets de carga en un mes.</td><td>Soporte + QA</td><td>2 tickets de carga o menos por mes</td><td>31 dic</td><td><span class="st todo">Pendiente</span></td></tr>
+      <tr><td><span class="prio p2">P2</span></td><td><b>Diagnóstico de velocidad</b><small>Inicio de sesión e inicio del portal, antes de la próxima ola de renovaciones.</small></td><td>Respuesta al clic: 570 ms y 483 ms (bueno: menos de 200 ms).</td><td>Tecnología</td><td>Menos de 400 ms en enero; menos de 200 ms después</td><td>31 dic</td><td><span class="st todo">Pendiente</span></td></tr>
+      <tr><td><span class="prio p2">P2</span></td><td><b>Identificar personas y empresas en Clarity</b><small>Código interno del usuario y etiqueta de empresa, sin nombres ni correos.</small></td><td>Hoy solo contamos navegadores, no personas ni empresas.</td><td>Desarrollo + DPO</td><td>Contar personas y empresas desde la edición de enero</td><td>Enero</td><td><span class="st todo">Pendiente</span></td></tr>
+      <tr><td><span class="prio p2">P2</span></td><td><b>Desbloquear historias detenidas</b><small>Notificaciones de estado, pagos y cobros, corrección del cálculo NIC 12.</small></td><td>Varias historias de esas épicas están bloqueadas en Jira.</td><td>Producto (planning)</td><td>Ninguna historia bloqueada más de 2 semanas</td><td>Planning de diciembre</td><td><span class="st todo">Pendiente</span></td></tr>
+      <tr class="grp"><td colspan="7">Vigilar · sin acción todavía</td></tr>
+      <tr><td><span class="prio p3">P3</span></td><td><b>Mis estudios y Onboarding · Jerarquía</b><small>Revisar si los clics sin respuesta siguen subiendo.</small></td><td>Mis estudios: 457 clics sin respuesta (eran 170). Jerarquía: 199 (eran 116).</td><td>Producto</td><td>Que no crezcan en la próxima mensual</td><td>Enero</td><td><span class="st todo">Vigilando</span></td></tr>
+    </tbody>
+  </table>
+  <p class="note">Estados: Pendiente · En curso · Hecho · Vigilando. Las metas se miden con las mismas fuentes de esta edición; si una acción no mueve su cifra, la revisamos en la siguiente.</p>
+</section>
+
 <section class="method">
   <h2>Cómo leemos los datos</h2>
   <p><b>Fuentes.</b> Microsoft Clarity, proyecto actuaria+ (plus.actuaria.com): sesiones, usuarios, páginas, clics sin respuesta, clics de rabia y velocidad (INP) con visitas reales. Jira: mesa de ayuda de actuaria+ (tickets creados, sin correos de publicidad) y tablero de Producto Digital (historias cerradas).</p>
@@ -340,6 +391,6 @@ details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-
   <p><b>Privacidad.</b> Esta página no muestra nombres de clientes, enlaces a grabaciones ni datos personales. actuafast se sumará cuando su proyecto de Clarity esté conectado.</p>
 </section>
 </main>
-<footer>PULSO+ · Edición mensual N.º 1 · Noviembre 2026 · Uso interno de Actuaria Consultores · Próxima edición semanal: lunes 7 de diciembre de 2026</footer>
+<footer>PULSO+ · Edición mensual N.º 1 · Noviembre 2026 · Área de Producto Digital · Actuaria Consultores · Próxima edición semanal: lunes 7 de diciembre de 2026</footer>
 </body>
 </html>
