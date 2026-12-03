@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PULSO+ · Noviembre 2026 · El informe de los productos digitales de Actuaria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f2;--ink:#16213e;--muted:#5b6275;--navy:#2b4c9b;--deep:#121a3a;--coral:#e0733f;--line:#e6e1d8;--up:#1f7a4d;--down:#b23b2a;--card:#ffffff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Nunito Sans",system-ui,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+a{color:var(--navy)}
+.kicker{font:800 12px/1.2 "Nunito Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--coral)}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.1;margin:0}
+.strong{font-weight:800}
+/* cabecera */
+.top{border-bottom:1px solid var(--line);font:700 12px/1.4 "Nunito Sans";letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:14px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mast{text-align:center;padding:34px 0 18px}
+.mast .brand{font:800 clamp(56px,10vw,120px)/0.9 "Fraunces";letter-spacing:-.02em;color:var(--deep)}
+.mast .brand span{color:var(--coral)}
+.mast .tag{margin-top:12px;font:700 13px/1.4 "Nunito Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+nav.sec{position:sticky;top:0;z-index:5;background:var(--bg);border-top:3px solid var(--deep);border-bottom:1px solid var(--line)}
+nav.sec ul{list-style:none;margin:0 auto;padding:10px 24px;display:flex;gap:22px;overflow-x:auto;max-width:1120px}
+nav.sec a{text-decoration:none;color:var(--ink);font:800 12px/1 "Nunito Sans";letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+nav.sec a:hover{color:var(--coral)}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-title{font:800 clamp(30px,4vw,44px)/1.05 "Fraunces";margin:6px 0 10px}
+.lead{color:var(--muted);max-width:760px}
+/* portada */
+.cover{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.hero-num{font:800 clamp(80px,13vw,150px)/.85 "Fraunces";color:var(--navy)}
+.hero-cap{font:800 13px/1.3 "Nunito Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.cover h1{font-size:clamp(30px,4.2vw,48px);margin:22px 0 14px}
+.byline{font:800 12px/1 "Nunito Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:18px}
+img,.img-slot{width:100%;border-radius:6px;display:block;object-fit:cover;border:6px solid #f3c4a8}
+.img-slot{background:repeating-linear-gradient(135deg,#eee7dc 0 12px,#f6f1e9 12px 24px);display:flex;align-items:center;justify-content:center;color:var(--muted);font:700 13px "Nunito Sans";letter-spacing:.08em;text-transform:uppercase}
+.trend{margin-top:42px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;border-top:1px solid var(--line);padding-top:20px}
+.trend .n{font:800 30px/1 "Fraunces";color:var(--coral)}
+.trend .t{font-weight:800;margin-top:6px;line-height:1.25}
+.trend .s{color:var(--muted);font-size:14px}
+.trend-cap{grid-column:1/-1;font:700 12px "Nunito Sans";letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+/* tarjetas */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+.kpi .k{font:800 12px/1.2 "Nunito Sans";letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.kpi .v{font:800 46px/1 "Fraunces";margin:12px 0 6px;color:var(--deep)}
+.badge{display:inline-block;font:800 13px/1 "Nunito Sans";padding:5px 8px;border-radius:4px}
+.badge.up{background:#e3f1e9;color:var(--up)} .badge.down{background:#f7e3df;color:var(--down)} .badge.flat{background:#eceef3;color:var(--muted)}
+.kpi p{font-size:15px;color:var(--muted);margin:10px 0 0}
+/* sube y baja */
+.movers{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:26px}
+.movers h3{font:800 24px "Fraunces";margin-bottom:6px}
+.movers h3.up{color:var(--up)} .movers h3.down{color:var(--down)}
+.mv{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.mv b{display:block} .mv small{color:var(--muted);font-size:14px}
+.mv .d{font:800 18px "Nunito Sans";white-space:nowrap} .mv .d.up{color:var(--up)} .mv .d.down{color:var(--down)}
+/* exclusiva */
+.exclusive{background:var(--deep);color:#f4f1ea;border-radius:10px;padding:44px;display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:start}
+.exclusive .kicker{color:#f3a77f}
+.exclusive h2{font-size:clamp(28px,3.4vw,40px);margin:10px 0 16px;color:#fff}
+.exclusive p{color:#d9dbe6}
+.quote{font:600 22px/1.35 "Fraunces";color:#fff;border-left:4px solid var(--coral);padding-left:16px;margin:22px 0 0}
+.funnel{margin-top:8px}
+.f-row{margin:10px 0}
+.f-bar{background:#4f6fc0;border-radius:0 4px 4px 0;height:34px;display:flex;align-items:center;padding-left:10px;font:800 16px "Nunito Sans";color:#fff}
+.f-lab{font-size:14px;color:#cfd3e2;margin-top:4px}
+.chart{width:100%;height:auto;display:block;margin-top:18px}
+.chart .ax{font:600 12px "Nunito Sans";fill:#5b6275}
+.chart .lbl{font:700 12px "Nunito Sans";fill:#16213e}
+.exclusive .chart .ax{fill:#aab0c6}.exclusive .chart .lbl{fill:#fff}
+.legend{display:flex;gap:18px;font-size:14px;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+/* historias */
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:26px}
+.story .kicker{color:var(--navy)}
+.story h3{font-size:24px;margin:8px 0 10px}
+.story p{margin:0 0 10px;font-size:16px}
+/* barras pareadas */
+.pbars{margin-top:20px}
+.pb-row{display:grid;grid-template-columns:220px 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.pb-lab{font-weight:800;font-size:15px}
+.pb-bars{display:grid;grid-template-columns:1fr 56px;row-gap:4px;align-items:center}
+.pb{height:12px;border-radius:0 4px 4px 0;min-width:2px}
+.pb.oct{background:var(--coral)} .pb.nov{background:var(--navy)}
+.pb-v{font-size:14px;color:var(--muted);text-align:right}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:10px}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+/* listas */
+.bts{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px;margin-top:24px}
+.bt b{display:block;font-size:17px} .bt span{color:var(--muted);font-size:15px}
+.bt em{font-style:normal;font:800 12px "Nunito Sans";letter-spacing:.08em;color:var(--coral)}
+.next{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:24px}
+.next div{border-top:3px solid var(--deep);padding-top:12px}
+.next b{display:block;font:800 19px/1.2 "Fraunces";margin-bottom:6px}
+.next span{font-size:15px;color:var(--muted)}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:26px 44px;margin-top:26px}
+.notes h3{font-size:21px;margin-bottom:6px}
+.notes p{margin:0;font-size:16px}
+.notes .dec{display:inline-block;margin-top:8px;font:800 12px "Nunito Sans";letter-spacing:.08em;text-transform:uppercase;color:var(--up)}
+.method{font-size:15px;color:var(--muted)}
+.method h2{font-size:26px;color:var(--ink);margin-bottom:10px}
+footer{padding:30px 0 60px;font-size:13px;color:var(--muted);text-align:center}
+details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-collapse:collapse;margin-top:8px} details td,details th{padding:4px 10px;border-bottom:1px solid var(--line);text-align:right} details td:first-child,details th:first-child{text-align:left}
+@media (max-width:860px){.cover,.exclusive,.two,.movers,.stories,.notes,.bts{grid-template-columns:1fr}.kpis,.next{grid-template-columns:1fr 1fr}.trend{grid-template-columns:1fr 1fr}.exclusive{padding:26px}.pb-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>Edición mensual N.º 1 · Jueves 3 de diciembre de 2026</span><span>El mes: noviembre · Contra: octubre · Producto: actuaria+ · Solo para el equipo</span></div>
+  <header class="mast">
+    <div class="brand">PULSO<span>+</span></div>
+    <div class="tag">El informe de los productos digitales de Actuaria · Lo que pasó, lo que importa y lo que decidimos</div>
+  </header>
+</div>
+<nav class="sec"><ul>
+  <li><a href="#portada">Portada</a></li><li><a href="#el-mes">El mes</a></li><li><a href="#exclusiva">Renovación</a></li>
+  <li><a href="#historias">Historias</a></li><li><a href="#friccion">Fricción</a></li><li><a href="#soporte">Soporte</a></li>
+  <li><a href="#dia-a-dia">Día a día</a></li><li><a href="#detras">Detrás de cámaras</a></li><li><a href="#viene">Lo que viene</a></li>
+  <li><a href="#notas">Notas de Producto</a></li>
+</ul></nav>
+
+<main class="wrap">
+<section id="portada">
+  <div class="cover">
+    <div>
+      <div class="hero-num">2,8×</div>
+      <div class="hero-cap">Las sesiones de octubre</div>
+      <div class="kicker" style="margin-top:28px">Portada · La renovación 2026–2027 mueve la plataforma</div>
+      <h1>Noviembre, el mes más activo de actuaria+: 6 843 sesiones y 3 168 usuarios</h1>
+      <p>Las sesiones casi se triplicaron frente a octubre (2 476) y los usuarios se multiplicaron por tres (eran 1 022). Detrás está la campaña de renovación: 2 712 sesiones entraron por un enlace de renovación. Pero no lo explica todo: sin esas sesiones, la plataforma igual creció 67 %.</p>
+      <p>El día récord fue el jueves 26 de noviembre, con 899 sesiones, más que cualquier semana completa de octubre.</p>
+      <div class="byline">Por el área de Producto Digital</div>
+    </div>
+    <div>{{IMG_COVER}}</div>
+  </div>
+  <div class="trend">
+    <div class="trend-cap">Lo más visitado de noviembre · sesiones por página</div>
+    <div><div class="n">1</div><div class="t">Inicio de sesión</div><div class="s">2 897 · eran 2 117</div></div>
+    <div><div class="n">2</div><div class="t">Inicio del portal</div><div class="s">1 731 · más del doble</div></div>
+    <div><div class="n">3</div><div class="t">Mis estudios</div><div class="s">1 426 · 2,4 veces octubre</div></div>
+    <div><div class="n">4</div><div class="t">Página principal</div><div class="s">797 · nueva en el top</div></div>
+    <div><div class="n">5</div><div class="t">Nuevo estudio</div><div class="s">675 · casi el doble</div></div>
+  </div>
+</section>
+
+<section id="el-mes">
+  <div class="kicker">El mes</div>
+  <h2 class="sec-title">Noviembre contra octubre</h2>
+  <p class="lead">Meses completos, del 1 al último día. Noviembre tuvo 18 días laborables (feriados el 2, 3 y 20) y octubre 21 (feriado el 9). Una sesión es una visita a plus.actuaria.com; una misma empresa puede tener varias.</p>
+  <div class="kpis">
+    <div class="kpi"><div class="k">Sesiones</div><div class="v">6 843</div><span class="badge up">↑ 176 %</span><p>Eran 2 476. Por día laborable: {{NOV_BD}} (eran {{OCT_BD}}).</p></div>
+    <div class="kpi"><div class="k">Usuarios</div><div class="v">3 168</div><span class="badge up">↑ 210 %</span><p>Eran 1 022. El 51 % de las sesiones fue de usuarios nuevos (46 % en octubre).</p></div>
+    <div class="kpi"><div class="k">Sin la renovación</div><div class="v">4 131</div><span class="badge up">↑ 67 %</span><p>Sesiones que no pasaron por un enlace de renovación. Octubre: 2 474.</p></div>
+    <div class="kpi"><div class="k">Tickets de soporte</div><div class="v">51</div><span class="badge down">↑ 122 %</span><p>Eran 23. Resueltos: 45. Más de la mitad, por acceso y usuarios.</p></div>
+  </div>
+  <div class="movers">
+    <div>
+      <h3 class="up">↑ En alza</h3>
+      <div class="mv"><div><b>Mis estudios</b><small>de 589 a 1 426 sesiones</small></div><div class="d up">+837</div></div>
+      <div class="mv"><div><b>Inicio del portal</b><small>de 804 a 1 731 sesiones</small></div><div class="d up">+927</div></div>
+      <div class="mv"><div><b>Mi cuenta · Empresas</b><small>de 151 a 417 sesiones</small></div><div class="d up">+266</div></div>
+      <div class="mv"><div><b>Restablecer contraseña</b><small>de 72 a 184 sesiones · 2,6 veces</small></div><div class="d up">+112</div></div>
+    </div>
+    <div>
+      <h3 class="down">↓ En baja</h3>
+      <div class="mv"><div><b>Nuevo estudio · clics sin respuesta</b><small>de 250 a 108, con el doble de sesiones</small></div><div class="d down">−142</div></div>
+      <div class="mv"><div><b>Página de error</b><small>de 46 a 35 sesiones</small></div><div class="d down">−11</div></div>
+      <div class="mv"><div><b>Clics de rabia por sesión</b><small>de 1,0 % a 0,8 % de las sesiones</small></div><div class="d down">−0,2 pts</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="exclusiva">
+  <div class="exclusive">
+    <div>
+      <div class="kicker">Exclusiva · Renovación 2026–2027</div>
+      <h2>2 712 sesiones en los enlaces de renovación; 138 llegaron hasta la proforma</h2>
+      <p>Los enlaces personalizados de renovación empezaron a circular el 4 de noviembre y tuvieron su gran ola del 25 al 27, con 612 sesiones solo el jueves 26. En octubre casi no existían: 2 sesiones.</p>
+      <p>De las sesiones que pulsaron «Confirmar renovación», 3 de cada 4 confirmaron su plan actual, 42 miraron o eligieron Enterprise y 29 el plan a la medida. 138 abrieron la proforma.</p>
+      <p>Lo que todavía no sabemos es cuántas empresas renovaron de verdad: Clarity cuenta sesiones, no contratos. Ese número hay que cruzarlo con Comercial y Salesforce.</p>
+      <p class="quote">«La campaña trajo gente; ahora toca medir cuántas renovaciones cerró.»</p>
+    </div>
+    <div>{{IMG_RENOV}}{{FUNNEL}}</div>
+  </div>
+  <div class="kicker" style="margin-top:34px">Sesiones por día en los enlaces de renovación · noviembre</div>
+  {{RENOV}}
+  <div class="legend"><span><i style="background:#2b4c9b"></i>Día laborable</span><span><i style="background:#2b4c9b;opacity:.35"></i>Fin de semana o feriado</span></div>
+</section>
+
+<section id="historias">
+  <div class="kicker">Historias del mes</div>
+  <h2 class="sec-title">Tres cosas que cuentan los datos</h2>
+  <div class="stories">
+    <div class="story">
+      <div class="kicker">Alerta</div>
+      <h3>Contactos: la mitad de las visitas hace clic sin respuesta</h3>
+      <p>La página Mi cuenta · Contactos recibió 311 sesiones y acumuló 698 clics sin respuesta: en 160 sesiones, 1 de cada 2, alguien tocó algo que no hizo nada.</p>
+      <p>El salto empieza el 9 de noviembre, justo después de que los cuatro contactos por empresa (pagos, facturación, cobranzas y técnico) pasaran a ser obligatorios. Antes de esa fecha, la página no pasaba de 16 por día; después llegó a 83.</p>
+    </div>
+    <div class="story">
+      <div class="kicker">Tendencia</div>
+      <h3>Entrar sigue siendo la parte difícil</h3>
+      <p>29 de los 51 tickets de soporte fueron de acceso: contraseñas, aprobación de usuarios, cambios de administrador. La página para restablecer la contraseña tuvo 184 sesiones, 2,6 veces octubre.</p>
+      <p>Con la renovación llegaron usuarios nuevos o que no entraban hace tiempo, y muchos se encuentran primero con la pantalla de acceso.</p>
+    </div>
+    <div class="story">
+      <div class="kicker">Buena noticia</div>
+      <h3>Nuevo estudio: el doble de uso, menos de la mitad de tropiezos</h3>
+      <p>La pantalla de Nuevo estudio pasó de 347 a 675 sesiones y sus clics sin respuesta bajaron de 250 a 108. En octubre era la página con más clics perdidos; en noviembre ya no está entre las cinco primeras.</p>
+      <p>Una posible razón: el 8 de noviembre se cerró el cambio que habilita «Solicitar mi estudio» solo cuando hay un plan aceptado. Conviene confirmarlo con las grabaciones.</p>
+    </div>
+  </div>
+</section>
+
+<section id="friccion">
+  <div class="kicker">Fricción</div>
+  <h2 class="sec-title">¿Dónde se traban los usuarios?</h2>
+  <p class="lead">Un clic sin respuesta es un toque que no produce ningún cambio en la pantalla: suele indicar algo que parece un botón y no lo es, o una acción lenta. La proporción de sesiones con al menos uno se mantuvo: 21 % en noviembre (1 441), 22 % en octubre (553).</p>
+  <div class="two">
+    <div>
+      <div class="kicker" style="color:var(--muted)">Clics sin respuesta por página</div>
+      {{DEAD}}
+      <div class="legend"><span><i style="background:#e0733f"></i>Octubre</span><span><i style="background:#2b4c9b"></i>Noviembre</span></div>
+      <p class="note">«—»: en octubre, Contactos no estaba entre las 10 páginas con más clics sin respuesta (menos de 29).</p>
+    </div>
+    <div>
+      <div class="kicker" style="color:var(--muted)">Velocidad al tocar (INP promedio)</div>
+      <div class="mv"><div><b>Inicio de sesión</b><small>de 437 a 570 milisegundos</small></div><div class="d down">+133 ms</div></div>
+      <div class="mv"><div><b>Inicio del portal</b><small>de 367 a 483 milisegundos</small></div><div class="d down">+116 ms</div></div>
+      <p class="note">El INP mide cuánto tarda la pantalla en reaccionar después de un clic. Google considera bueno menos de 200 ms y malo más de 500 ms. Son promedios de Clarity con visitas reales: con más tráfico, la respuesta empeoró en las dos páginas de entrada.</p>
+      <div class="mv" style="margin-top:14px"><div><b>Clics de rabia</b><small>varios clics seguidos en el mismo lugar</small></div><div class="d">54 sesiones</div></div>
+      <p class="note">0,8 % de las sesiones (24 y 1,0 % en octubre). Están repartidos: en la última semana, ninguna página tuvo más de una sesión con clics de rabia.</p>
+    </div>
+  </div>
+</section>
+
+<section id="soporte">
+  <div class="two">
+    <div>
+      <div class="kicker">Soporte</div>
+      <h2 class="sec-title">51 tickets, más del doble que en octubre</h2>
+      <p class="lead">Tickets creados en la mesa de ayuda de actuaria+ en Jira, sin contar correos de publicidad. Se resolvieron 45; 4 siguen en curso y 2 se derivaron como error.</p>
+      {{TICKETS}}
+      <div class="legend"><span><i style="background:#e0733f"></i>Octubre</span><span><i style="background:#2b4c9b"></i>Noviembre</span></div>
+      <p class="note">La carga de datos subió de 1 a 8 tickets: bases que no suben, plantillas con encabezados incompletos y errores en el paso 3.</p>
+    </div>
+    <div>{{IMG_SOPORTE}}</div>
+  </div>
+</section>
+
+<section id="dia-a-dia">
+  <div class="kicker">Día a día</div>
+  <h2 class="sec-title">Desde octubre, sesión por sesión</h2>
+  <p class="lead">Sesiones diarias en actuaria+. Más claros, los fines de semana y los feriados; la línea punteada es el promedio por día laborable de cada mes.</p>
+  {{DAILY}}
+  <div class="legend"><span><i style="background:#e0733f"></i>Octubre</span><span><i style="background:#2b4c9b"></i>Noviembre</span></div>
+  <details><summary>Ver las semanas de noviembre en tabla</summary>
+  <table><tr><th>Semana</th><th>Sesiones</th><th>En enlaces de renovación</th></tr>
+  <tr><td>2 al 8 nov (dos feriados)</td><td>694</td><td>222</td></tr>
+  <tr><td>9 al 15 nov</td><td>1 376</td><td>327</td></tr>
+  <tr><td>16 al 22 nov (un feriado)</td><td>1 209</td><td>260</td></tr>
+  <tr><td>23 al 29 nov</td><td>2 849</td><td>1 533</td></tr>
+  <tr><td>Lunes 30 nov</td><td>705</td><td>370</td></tr></table></details>
+</section>
+
+<section id="detras">
+  <div class="kicker">Detrás de cámaras</div>
+  <h2 class="sec-title">Lo que el equipo cerró en noviembre</h2>
+  <p class="lead">Historias cerradas en el tablero de Producto Digital que tocan actuaria+. La fecha es la del cierre en Jira.</p>
+  <div class="bts">
+    <div class="bt"><em>8 NOV</em><b>Empresas con sus cuatro contactos</b><span>Pagos, facturación, cobranzas y técnico pasan a ser obligatorios por empresa, con validaciones para que no se bloquee la facturación.</span></div>
+    <div class="bt"><em>8 NOV</em><b>«Solicitar mi estudio» con plan aceptado</b><span>El pedido de estudio solo se habilita cuando la empresa ya aceptó un plan.</span></div>
+    <div class="bt"><em>8 NOV</em><b>Actas que se descargan en actuaria+</b><span>Las descargas de actas funcionan desde la plataforma y la fecha se muestra con el formato correcto.</span></div>
+    <div class="bt"><em>24 NOV</em><b>Importación de impuestos diferidos (NIC 12)</b><span>Un recorrido de tres pasos para importar estudios en PDF y Excel, con validaciones por fila y cuadre de cifras de control.</span></div>
+    <div class="bt"><em>24 NOV</em><b>Actas sincronizadas con actuafast</b><span>El estado de cada acta es el mismo en las dos plataformas, y un pedido puede tener varias actas.</span></div>
+    <div class="bt"><em>24 NOV</em><b>Home ordenado, pago delegado y encuesta de onboarding</b><span>Nuevo orden de los procesos en el Home, pago por transferencia cuando paga un tercero y encuesta de bienvenida conectada a Smile.</span></div>
+    <div class="bt"><em>24–26 NOV</em><b>Control Tributario de Provisiones, listo para producción</b><span>Kárdex, ficha del trabajador, salidas del ejercicio y descarga a Excel con datos reales, más la migración de la base anterior.</span></div>
+    <div class="bt"><em>24 NOV</em><b>Menos correos de cambio de estado</b><span>Se apagaron temporalmente mientras se rediseñan las notificaciones.</span></div>
+  </div>
+</section>
+
+<section id="viene">
+  <div class="kicker">Lo que viene</div>
+  <h2 class="sec-title">Diciembre en el radar</h2>
+  <div class="next">
+    <div><b>Nuevo simulador de beneficios</b><span>Nueva barra lateral con tres herramientas y textos revisados: 11 historias en pruebas.</span></div>
+    <div><b>Avisos de estado del pedido</b><span>actuaria+ enviará los cambios de estado; está bloqueado hasta tener los subdominios de correo.</span></div>
+    <div><b>Pagos y cobros</b><span>Prepago con proforma automática y pago mensual para Enterprise: varias historias bloqueadas.</span></div>
+    <div><b>Próximas ediciones</b><span>Semanal: lunes 7 de diciembre (30 nov al 6 dic). Mensual de diciembre: primera semana de enero.</span></div>
+  </div>
+</section>
+
+<section id="notas">
+  <div class="kicker">Notas de Producto · Para decidir</div>
+  <h2 class="sec-title">Lo que la plataforma nos pide este mes</h2>
+  <p class="lead">Seis notas, todas basadas en los datos de esta edición. Cada una termina con la decisión que proponemos.</p>
+  <div class="notes">
+    <div><h3>Contactos necesita una revisión urgente</h3><p>1 de cada 2 sesiones en Contactos tiene clics sin respuesta desde que los cuatro contactos son obligatorios. Ver 10 grabaciones de esa página y revisar qué elemento confunde (campos bloqueados, botones que no guardan, mensajes que no aparecen).</p><span class="dec">Decisión propuesta: historia de mejora en el próximo sprint</span></div>
+    <div><h3>Contar renovaciones, no solo sesiones</h3><p>Hay 138 sesiones que abrieron la proforma, pero no sabemos cuántas renovaciones se cerraron. Cruzarlo con Comercial y marcar en Clarity el evento «renovación confirmada» para medir el embudo completo.</p><span class="dec">Decisión propuesta: evento personalizado en Clarity</span></div>
+    <div><h3>Acceso: menos tickets con autoservicio</h3><p>57 % de los tickets es de acceso. Recordar el usuario, explicar mejor los errores de inicio de sesión y dejar que el administrador apruebe a su equipo sin pasar por soporte.</p><span class="dec">Decisión propuesta: épica de autoservicio de acceso</span></div>
+    <div><h3>La carga de datos empieza a doler</h3><p>De 1 a 8 tickets por bases y plantillas. Revisar el paso 3 y la plantilla descargable, que llegó con encabezados incompletos.</p><span class="dec">Decisión propuesta: revisión con soporte y QA</span></div>
+    <div><h3>Velocidad de las páginas de entrada</h3><p>Inicio de sesión e inicio del portal reaccionan más lento con más tráfico (570 y 483 ms). Pedir a Tecnología un diagnóstico antes de la próxima ola de renovaciones.</p><span class="dec">Decisión propuesta: diagnóstico técnico</span></div>
+    <div><h3>Desbloquear lo que espera</h3><p>Notificaciones, pagos y la corrección del cálculo NIC 12 tienen historias bloqueadas. Revisar en la planificación qué depende de nosotros y qué de terceros.</p><span class="dec">Decisión propuesta: revisión de bloqueos en la planning</span></div>
+  </div>
+</section>
+
+<section class="method">
+  <h2>Cómo leemos los datos</h2>
+  <p><b>Fuentes.</b> Microsoft Clarity, proyecto actuaria+ (plus.actuaria.com): sesiones, usuarios, páginas, clics sin respuesta, clics de rabia y velocidad (INP) con visitas reales. Jira: mesa de ayuda de actuaria+ (tickets creados, sin correos de publicidad) y tablero de Producto Digital (historias cerradas).</p>
+  <p><b>Periodos.</b> Meses completos: octubre (1–31) y noviembre (1–30) de 2026, con el día que usa Clarity. Días laborables sin fines de semana ni feriados (9 de octubre; 2, 3 y 20 de noviembre).</p>
+  <p><b>Renovación.</b> Las sesiones de renovación son las que abrieron un enlace personalizado de renovación. Los pasos del embudo salen de las sesiones grabadas que pulsaron «Confirmar renovación» (349); una empresa puede tener varias sesiones, así que no son contratos.</p>
+  <p><b>Privacidad.</b> Esta página no muestra nombres de clientes, enlaces a grabaciones ni datos personales. actuafast se sumará cuando su proyecto de Clarity esté conectado.</p>
+</section>
+</main>
+<footer>PULSO+ · Edición mensual N.º 1 · Noviembre 2026 · Uso interno de Actuaria Consultores · Próxima edición semanal: lunes 7 de diciembre de 2026</footer>
+</body>
+</html>
