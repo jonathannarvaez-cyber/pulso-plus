@@ -130,8 +130,8 @@ details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-
       <div class="hero-num">2,8×</div>
       <div class="hero-cap">Las sesiones de octubre</div>
       <div class="kicker" style="margin-top:28px">Portada · La renovación 2026–2027 mueve la plataforma</div>
-      <h1>Noviembre, el mes más activo de actuaria+: 6 843 sesiones y 3 168 usuarios</h1>
-      <p>Las sesiones casi se triplicaron frente a octubre (2 476) y los usuarios se multiplicaron por tres (eran 1 022). Detrás está la campaña de renovación: 2 712 sesiones entraron por un enlace de renovación. Pero no lo explica todo: sin esas sesiones, la plataforma igual creció 67 %.</p>
+      <h1>Noviembre, el mes más activo de actuaria+: 6 843 sesiones y 3 168 usuarios únicos</h1>
+      <p>Las sesiones casi se triplicaron frente a octubre (2 476) y los usuarios únicos se multiplicaron por tres (eran 1 022; Clarity los cuenta por navegador, no por persona). Detrás está la campaña de renovación: 2 712 sesiones entraron por un enlace de renovación. Pero no lo explica todo: sin esas sesiones, la plataforma igual creció 67 %.</p>
       <p>El día récord fue el jueves 26 de noviembre, con 899 sesiones, más que cualquier semana completa de octubre.</p>
       <div class="byline">Por el área de Producto Digital</div>
     </div>
@@ -153,7 +153,7 @@ details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-
   <p class="lead">Meses completos, del 1 al último día. Noviembre tuvo 18 días laborables (feriados el 2, 3 y 20) y octubre 21 (feriado el 9). Una sesión es una visita a plus.actuaria.com; una misma empresa puede tener varias.</p>
   <div class="kpis">
     <div class="kpi"><div class="k">Sesiones</div><div class="v">6 843</div><span class="badge up">↑ 176 %</span><p>Eran 2 476. Por día laborable: {{NOV_BD}} (eran {{OCT_BD}}).</p></div>
-    <div class="kpi"><div class="k">Usuarios</div><div class="v">3 168</div><span class="badge up">↑ 210 %</span><p>Eran 1 022. El 51 % de las sesiones fue de usuarios nuevos (46 % en octubre).</p></div>
+    <div class="kpi"><div class="k">Usuarios (navegadores únicos)</div><div class="v">3 168</div><span class="badge up">↑ 210 %</span><p>Eran 1 022. No son personas ni empresas: ver «Cómo leemos los datos». El 51 % de las sesiones vino de navegadores nuevos (46 % en octubre).</p></div>
     <div class="kpi"><div class="k">Sin la renovación</div><div class="v">4 131</div><span class="badge up">↑ 67 %</span><p>Sesiones que no pasaron por un enlace de renovación. Octubre: 2 474.</p></div>
     <div class="kpi"><div class="k">Tickets de soporte</div><div class="v">51</div><span class="badge down">↑ 122 %</span><p>Eran 23. Resueltos: 45. Más de la mitad, por acceso y usuarios.</p></div>
   </div>
@@ -297,7 +297,7 @@ details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-
 <section id="notas">
   <div class="kicker">Notas de Producto · Para decidir</div>
   <h2 class="sec-title">Lo que la plataforma nos pide este mes</h2>
-  <p class="lead">Seis notas, todas basadas en los datos de esta edición. Cada una termina con la decisión que proponemos.</p>
+  <p class="lead">Siete notas, todas basadas en los datos de esta edición. Cada una termina con la decisión que proponemos.</p>
   <div class="notes">
     <div><h3>Contactos necesita una revisión urgente</h3><p>1 de cada 2 sesiones en Contactos tiene clics sin respuesta desde que los cuatro contactos son obligatorios. Ver 10 grabaciones de esa página y revisar qué elemento confunde (campos bloqueados, botones que no guardan, mensajes que no aparecen).</p><span class="dec">Decisión propuesta: historia de mejora en el próximo sprint</span></div>
     <div><h3>Contar renovaciones, no solo sesiones</h3><p>Hay 138 sesiones que abrieron la proforma, pero no sabemos cuántas renovaciones se cerraron. Cruzarlo con Comercial y marcar en Clarity el evento «renovación confirmada» para medir el embudo completo.</p><span class="dec">Decisión propuesta: evento personalizado en Clarity</span></div>
@@ -305,12 +305,14 @@ details{margin-top:14px;font-size:14px;color:var(--muted)} details table{border-
     <div><h3>La carga de datos empieza a doler</h3><p>De 1 a 8 tickets por bases y plantillas. Revisar el paso 3 y la plantilla descargable, que llegó con encabezados incompletos.</p><span class="dec">Decisión propuesta: revisión con soporte y QA</span></div>
     <div><h3>Velocidad de las páginas de entrada</h3><p>Inicio de sesión e inicio del portal reaccionan más lento con más tráfico (570 y 483 ms). Pedir a Tecnología un diagnóstico antes de la próxima ola de renovaciones.</p><span class="dec">Decisión propuesta: diagnóstico técnico</span></div>
     <div><h3>Desbloquear lo que espera</h3><p>Notificaciones, pagos y la corrección del cálculo NIC 12 tienen historias bloqueadas. Revisar en la planificación qué depende de nosotros y qué de terceros.</p><span class="dec">Decisión propuesta: revisión de bloqueos en la planning</span></div>
+    <div><h3>Contar personas y empresas, no navegadores</h3><p>Hoy Clarity cuenta usuarios por navegador: la misma persona en dos equipos suma dos, y no sabemos a qué empresa pertenece cada visita. Si actuaria+ envía a Clarity un código interno del usuario al iniciar sesión y una etiqueta con la empresa (nunca nombres ni correos), podremos medir personas reales, empresas activas y cuántas empresas renovaron. Validarlo antes con el Delegado de Protección de Datos.</p><span class="dec">Decisión propuesta: historia técnica + visto bueno del DPO</span></div>
   </div>
 </section>
 
 <section class="method">
   <h2>Cómo leemos los datos</h2>
   <p><b>Fuentes.</b> Microsoft Clarity, proyecto actuaria+ (plus.actuaria.com): sesiones, usuarios, páginas, clics sin respuesta, clics de rabia y velocidad (INP) con visitas reales. Jira: mesa de ayuda de actuaria+ (tickets creados, sin correos de publicidad) y tablero de Producto Digital (historias cerradas).</p>
+  <p><b>Sesiones y usuarios.</b> Una sesión es cada ingreso a actuaria+: la misma persona que entra cinco veces suma cinco sesiones. Un usuario es un navegador único según Clarity (por cookie), no una persona ni una empresa: la misma persona en su laptop y en su celular cuenta como dos, y dos personas que comparten computadora y navegador cuentan como una. Hoy no podemos contar empresas.</p>
   <p><b>Periodos.</b> Meses completos: octubre (1–31) y noviembre (1–30) de 2026, con el día que usa Clarity. Días laborables sin fines de semana ni feriados (9 de octubre; 2, 3 y 20 de noviembre).</p>
   <p><b>Renovación.</b> Las sesiones de renovación son las que abrieron un enlace personalizado de renovación. Los pasos del embudo salen de las sesiones grabadas que pulsaron «Confirmar renovación» (349); una empresa puede tener varias sesiones, así que no son contratos.</p>
   <p><b>Privacidad.</b> Esta página no muestra nombres de clientes, enlaces a grabaciones ni datos personales. actuafast se sumará cuando su proyecto de Clarity esté conectado.</p>
