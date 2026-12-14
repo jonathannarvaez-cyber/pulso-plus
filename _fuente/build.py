@@ -131,7 +131,7 @@ ctx = dict(
 )
 for k,v in ctx.items(): TPL = TPL.replace("{{"+k+"}}", v)
 open(f"{OUT}/ediciones/2026-11-mensual.html","w",encoding="utf-8").write(TPL.replace("{ROOT}","../"))
-open(f"{OUT}/index.html","w",encoding="utf-8").write(TPL.replace("{ROOT}",""))
+# index.html ahora lo genera la edición más reciente (ver build_semanal.py); no se sobrescribe aquí.
 open(f"{OUT}/.nojekyll","w").write("")
 open(f"{OUT}/robots.txt","w").write("User-agent: *\nDisallow: /\n")
 print("ok", n(oct_bd_avg), n(nov_bd_avg))
